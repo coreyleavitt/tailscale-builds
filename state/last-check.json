@@ -1,5 +1,5 @@
 {
-  "upstream_latest": "v1.106.3",
-  "our_latest_release": "v1.104.7",
+  "upstream_latest": "v1.106.4",
+  "our_latest_release": "v1.106.3",
   "needs_build": true
 }
